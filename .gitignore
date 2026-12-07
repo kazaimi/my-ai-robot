@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Secrets & local config
+.env
+*.key
+*.pem
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large temporary CAD/FEA solver files
+*.rst
+*.rth
+*.db
+*.dbb
+*.full
+*.esav
+*.odb
+*.stt
+*.mdl
+*.prt
+*.sim
+~$*
